@@ -1,0 +1,6 @@
+output.xml
+log.html
+report.html
+results/
+*.pyc
+__pycache__/
